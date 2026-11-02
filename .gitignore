@@ -18,6 +18,10 @@ node_modules/
 # v6 build files
 /build/
 /packages/*/dist/
+# concord fork: the front installs these three from git, so their builds are committed
+!/packages/router/dist/
+!/packages/react-router/dist/
+!/packages/react-router-dom/dist/
 /packages/*/LICENSE.md
 
 # compat module copies
